@@ -1,0 +1,5 @@
+[09-Sep-2024 14:31:29 Asia/Kolkata] PHP Fatal error:  Cannot redeclare GetQueryModel::getQualityChecks() in /home/n9lbdv3zl2bp/public_html/aditya.aptsolutions.in/application/models/getQuery/GetQueryModel.php on line 3967
+[09-Sep-2024 15:44:38 Asia/Kolkata] PHP Fatal error:  Cannot redeclare ReportsController::Reports() in /home/n9lbdv3zl2bp/public_html/aditya.aptsolutions.in/application/controllers/ReportsController.php on line 767
+[09-Sep-2024 15:46:44 Asia/Kolkata] PHP Fatal error:  Cannot redeclare ReportsController::Reports() in /home/n9lbdv3zl2bp/public_html/aditya.aptsolutions.in/application/controllers/ReportsController.php on line 767
+[09-Sep-2024 15:46:51 Asia/Kolkata] PHP Fatal error:  Cannot redeclare ReportsController::Reports() in /home/n9lbdv3zl2bp/public_html/aditya.aptsolutions.in/application/controllers/ReportsController.php on line 767
+[09-Sep-2024 15:47:34 Asia/Kolkata] PHP Fatal error:  Cannot redeclare ReportsController::RMtraceability() in /home/n9lbdv3zl2bp/public_html/aditya.aptsolutions.in/application/controllers/ReportsController.php on line 768
